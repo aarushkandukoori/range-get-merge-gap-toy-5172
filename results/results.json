@@ -1,0 +1,14 @@
+{
+  "recall10_c40": 0.882,
+  "req_gap0_c40": 34.57,
+  "kb_gap0_c40": 160.0,
+  "best_gap_c40": 32,
+  "ms_best_c40": 30.7,
+  "recall10_c160": 0.999,
+  "req_gap0_c160": 71.56,
+  "kb_gap0_c160": 640.0,
+  "best_gap_c160": 32,
+  "ms_best_c160": 33.6,
+  "req_whole": 3.76,
+  "kb_whole": 3431.8
+}
